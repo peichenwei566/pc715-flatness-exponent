@@ -1,0 +1,6 @@
+poly degree 1 in ln r: predicted-optimal d = 0.208885, true held-out score 2.0983e+09
+poly degree 2 in ln r: predicted-optimal d = 0.172274, true held-out score 4.6441e+08
+poly degree 3 in ln r: predicted-optimal d = 0.040441, true held-out score 4.6835e+09
+a + b ln r + c r: d = 0.158708, true held-out score 1.6868e+08
+a + b ln r + c/r: d = 0.181421, true held-out score 7.5831e+08
+a + b ln r + c r^(2/3): d = 0.163857, true held-out score 2.6121e+08
